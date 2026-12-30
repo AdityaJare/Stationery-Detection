@@ -1,0 +1,14 @@
+/dataset/
+/images/
+/runs/
+
+*.mp4
+*.pt
+*.cache
+
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.vscode/
